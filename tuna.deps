@@ -5,6 +5,6 @@
   (build))
 (library chez-procfs
   (git "https://github.com/jaybonthius/chez-procfs.git")
-  (commit "eb3046f770d17ba87aa3796992d9306373857810")
+  (commit "bcc90fd996bc7c22e3c71d860e8a1b571e3cd998")
   (library-directories ("src" . "build/obj/src"))
   (build))
