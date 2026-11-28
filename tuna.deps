@@ -1,10 +1,10 @@
 (library chez-host
   (git "https://github.com/jaybonthius/chez-host.git")
-  (commit "a4d15bb2e00d8e77682048ca7daf9ba82d0aad65")
+  (commit "0126bc6b95435799853787f7e97974c3ab2439b0")
   (library-directories ("src" . "build/obj/src"))
   (build))
 (library chez-procfs
   (git "https://github.com/jaybonthius/chez-procfs.git")
-  (commit "0b71724084ddaa711022a2fd69689606bacd11a3")
+  (commit "eb3046f770d17ba87aa3796992d9306373857810")
   (library-directories ("src" . "build/obj/src"))
   (build))
