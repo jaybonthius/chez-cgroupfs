@@ -50,7 +50,6 @@
 
   (define (text fs group name) (host-read-file (file fs group name)))
 
-  ;; The word max, for no limit, reads as +inf.0.
   (define (limit s) (if (string=? s "max") +inf.0 (string->number s 10)))
 
   (define (number fs group name)
